@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anti‑Scam Chat</title>
+    <meta name="description" content="Get quick guidance on suspicious messages, links, and offers. Paste it, and our anti‑scam chat will help you assess the risk." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">🛡️</span>
+          <span class="brand-name">Anti‑Scam Chat</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-content">
+          <h1 class="hero-title">Stop scams before they start</h1>
+          <p class="hero-subtitle">Paste a suspicious text, email, or link. Get instant guidance on what to do next.</p>
+          <div class="hero-cta">
+            <a href="#chat" class="btn btn-primary" id="startChatBtn">Start chat</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="chat-card" id="chat" aria-labelledby="chatHeading">
+          <div class="chat-card-header">
+            <h2 class="chat-title" id="chatHeading">Anti‑Scam Assistant</h2>
+            <span class="badge">Beta</span>
+          </div>
+
+          <div class="chat-window" id="chatWindow" aria-live="polite">
+            <div class="message bot">
+              <div class="bubble">
+                Hi! I can help you evaluate suspicious messages and links. Share details below and I’ll point out red flags.
+              </div>
+            </div>
+            <div class="message user">
+              <div class="bubble">
+                I received a text saying my bank account will be closed unless I click a link to verify.
+              </div>
+            </div>
+            <div class="message bot">
+              <div class="bubble">
+                This shows several red flags: urgency, threat of account closure, and a link. Avoid clicking. Instead, log in through your bank’s official app or website, or call the number on your card.
+              </div>
+            </div>
+          </div>
+
+          <form class="composer" id="composer" autocomplete="off">
+            <label class="sr-only" for="messageInput">Your message</label>
+            <input id="messageInput" name="message" type="text" placeholder="Paste a suspicious message or link…" />
+            <button type="submit" class="btn btn-primary" id="sendButton">Send</button>
+          </form>
+
+          <p class="disclaimer">This tool does not replace professional or legal advice. When in doubt, contact the organization directly via official channels.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Anti‑Scam Chat</p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
